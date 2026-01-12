@@ -1,0 +1,772 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "navigation_slideshow_xQPzwc": {
+      "type": "navigation-slideshow",
+      "blocks": {
+        "slide_UnAp9r": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Bildschirmfoto_2025-07-15_um_19.25.32.png",
+            "overlay_text_align": "text-start",
+            "mob_center_text": true,
+            "subheading": "⭐⭐⭐⭐⭐ über 3.000 zufriedene Kunden",
+            "heading": "Farben direkt von Hersteller",
+            "heading_size": "h1",
+            "heading_h1": true,
+            "text": "<p>In Österreich hergestellt - mit einem Klick bei dir zuhause! </p>",
+            "enlarge_text": true,
+            "button_1_label": "Zu den Produkten",
+            "button_1_link": "shopify://collections",
+            "button_1_style": "btn btn--primary",
+            "button_2_label": "Sommer Sale",
+            "button_2_link": "shopify://collections/farbtone",
+            "button_2_style": "btn btn--secondary",
+            "transparent_content_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "slide_UnAp9r"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "height_mode": "fixed",
+        "fixed_height_desktop": 600,
+        "fixed_height_mobile": 350,
+        "quick_nav_menu": "",
+        "quick_nav_title": "Finde die passende Farbe",
+        "quick_nav_image_ratio": "1",
+        "quick_nav_image_fit": "contain",
+        "quick_nav_use_product_image": true,
+        "quick_nav_color_scheme": "default",
+        "quick_nav_show_price": true,
+        "menu_1_text": "Was willst du streichen?",
+        "menu_1_display": "large_text",
+        "menu_2_text": "",
+        "menu_2_display": "large_text",
+        "menu_3_text": "",
+        "menu_3_display": "large_text",
+        "nav_style": "slideshow_nav_lines",
+        "pagination_color": "#ffffff",
+        "transition": "slide-fade",
+        "autoplay": false,
+        "slider_pause": false,
+        "autoplay_speed": 5,
+        "color_scheme": "white",
+        "full_width": true,
+        "tint_color": "#000000",
+        "tint_opacity": 25,
+        "accessibility_info": "Featured collections and new arrivals",
+        "prevent_animation": false
+      }
+    },
+    "new_banner_DFxVar": {
+      "type": "new-banner",
+      "blocks": {
+        "image_mQegnG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/iStock-2166844829.jpg",
+            "button_text": "Farben & Produkte",
+            "button_link": "shopify://collections/farben-und-produkte"
+          }
+        },
+        "image_Pe6KXn": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Vater_und_Sohn_streichen.png",
+            "button_text": "Projekte",
+            "button_link": "shopify://collections"
+          }
+        },
+        "image_ygMrYa": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/adobe_555036928.png",
+            "button_text": "Über uns",
+            "button_link": "shopify://pages/uber-uns"
+          }
+        },
+        "image_VK9RAg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/iStock-1138365767-ai-modified-da572c4a-f898-4f5a-96ad-26e48f05b2ee.jpg",
+            "button_text": "Zubehör",
+            "button_link": "shopify://collections/werkzeuge"
+          }
+        }
+      },
+      "block_order": [
+        "image_mQegnG",
+        "image_Pe6KXn",
+        "image_ygMrYa",
+        "image_VK9RAg"
+      ],
+      "name": "Images banner",
+      "settings": {
+        "image": "shopify://shop_images/Design_ohne_Titel_25.png",
+        "above_heading": "über 10.000 zufriedene Kunden",
+        "star_svg": true,
+        "heading": "Farben direkt vom Hersteller",
+        "subheading": "<p>In Österreich hergestellt - mit einem Klick bei dir zuhause! </p>",
+        "button_text_1": "Zu den Produkten",
+        "button_url_1": "shopify://collections/farben-und-produkte",
+        "button_text_2": "Über uns",
+        "button_url_2": "",
+        "height_desktop": 600,
+        "top_spacing_desktop": 0,
+        "bottom_spacing_desktop": 0,
+        "top_spacing_mobile": 0,
+        "bottom_spacing_mobile": 0
+      }
+    },
+    "promo_strip_f4Cxmr": {
+      "type": "promo-strip",
+      "blocks": {
+        "heading_JkLPAy": {
+          "type": "heading",
+          "settings": {
+            "heading": "NEUJAHRSBONUS 10%",
+            "heading_size": "h4",
+            "show_on_mobile": true,
+            "show_on_desktop": true
+          }
+        },
+        "text_WxHUE9": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>SOMME</p>",
+            "enlarge_text": true,
+            "show_on_mobile": true,
+            "show_on_desktop": true
+          }
+        },
+        "discount_JQWrUx": {
+          "type": "discount",
+          "settings": {
+            "discount_code": "10TALER"
+          }
+        }
+      },
+      "block_order": [
+        "heading_JkLPAy",
+        "text_WxHUE9",
+        "discount_JQWrUx"
+      ],
+      "settings": {
+        "section_height": "xsmall",
+        "color_scheme": "3",
+        "full_width": true,
+        "dividers": "none",
+        "prevent_animation": false
+      }
+    },
+    "collection-list": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_DzJYdA": {
+          "type": "collection",
+          "settings": {
+            "collection": "wandfarbe",
+            "image": "shopify://shop_images/AdobeStock_94483618_1.jpg"
+          }
+        },
+        "collection_fTTeek": {
+          "type": "collection",
+          "settings": {
+            "collection": "mobel-1",
+            "image": "shopify://shop_images/AdobeStock_211126066_2.jpg"
+          }
+        },
+        "collection_Lkkz34": {
+          "type": "collection",
+          "settings": {
+            "collection": "kuchenfarbe",
+            "image": "shopify://shop_images/pexels-falling4utah-1080721.jpg"
+          }
+        },
+        "collection-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "fliesenlack",
+            "image": "shopify://shop_images/iStock-1389666546.jpg"
+          }
+        },
+        "collection-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "mobellack",
+            "image": "shopify://shop_images/moebel-lackieren.webp"
+          }
+        },
+        "collection_NQCXgk": {
+          "type": "collection",
+          "settings": {
+            "collection": "turen",
+            "image": "shopify://shop_images/09_Tueren_Streichen_02.avif"
+          }
+        },
+        "collection_dijeBC": {
+          "type": "collection",
+          "settings": {
+            "collection": "holzpaneele",
+            "image": "shopify://shop_images/06_Holzpaneele_Streichen.avif"
+          }
+        },
+        "collection_Um9hhd": {
+          "type": "collection",
+          "settings": {
+            "collection": "fassade",
+            "image": "shopify://shop_images/kaltbau.webp"
+          }
+        },
+        "collection_HUkdcC": {
+          "type": "collection",
+          "settings": {
+            "collection": "fenster",
+            "image": "shopify://shop_images/05_Fenster_freshly_painted_2.jpg"
+          }
+        },
+        "collection_DAnQQ9": {
+          "type": "collection",
+          "settings": {
+            "collection": "gartenzaun",
+            "image": "shopify://shop_images/10_Gartenzaun_Streichen.jpg"
+          }
+        },
+        "collection_e8AN4W": {
+          "type": "collection",
+          "settings": {
+            "collection": "metall-streichen",
+            "image": "shopify://shop_images/Tipps_Tricks_Treppengelaender-streichen_Buybox.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "collection_DzJYdA",
+        "collection_fTTeek",
+        "collection_Lkkz34",
+        "collection-0",
+        "collection-1",
+        "collection_NQCXgk",
+        "collection_dijeBC",
+        "collection_Um9hhd",
+        "collection_HUkdcC",
+        "collection_DAnQQ9",
+        "collection_e8AN4W"
+      ],
+      "custom_css": [
+        ".section-collection-list .collection-list__item {max-width: 200px; /* kleinere Breite pro Item */ margin: 0 auto;}",
+        ".section-collection-list .collection-list__item img {width: 100%; height: auto; border-radius: 16px; /* abgerundete Ecken */}"
+      ],
+      "settings": {
+        "title": "Farben & Lacke für dein Projekt",
+        "heading_align": "text-center",
+        "button_label": "",
+        "button_link": "",
+        "layout": "carousel",
+        "card_size": "small",
+        "use_product_image": true,
+        "circle_image": false,
+        "show_border": false,
+        "color_scheme": "none",
+        "full_width": false
+      }
+    },
+    "media-with-text": {
+      "type": "media-with-text",
+      "blocks": {
+        "media-with-text-heading-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Wer sind wir?",
+            "heading_size": "h3",
+            "heading_h1": false
+          }
+        },
+        "media-with-text-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Hagentaler ist ein Familienbetrieb, geführt von Vater und Sohn. Bei uns machen Menschen Farbe – mit Leidenschaft, Erfahrung und einem Auge fürs Detail. Unser Anspruch ist einfach: Qualität, auf die du dich verlassen kannst.</p><p>Seit über 80 Jahren steht die Marke Hagentaler für Farben und Lacke, die halten, was sie versprechen. 2008 haben wir diese Tradition übernommen und führen sie mit derselben Überzeugung weiter – ehrlich, bodenständig und nah am Kunden.</p><p>Bis heute lag unser Fokus klar auf Profis. Ab sofort öffnen wir unser Sortiment auch für Heimwerker und DIY-Begeisterte – direkt, unkompliziert und mit derselben Qualität, die Profis seit Jahrzehnten schätzen.</p><p>Was dich bei uns erwartet? Produkte, die überzeugen. Beratung, die ehrlich ist. Und ein Service, bei dem du merkst: Hier kümmert sich jemand wirklich um dein Anliegen.</p>",
+            "enlarge_text": false
+          }
+        },
+        "media-with-text-button-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "Mehr über uns",
+            "button_link": "shopify://pages/uber-uns",
+            "button_style": "btn btn--primary"
+          }
+        }
+      },
+      "block_order": [
+        "media-with-text-heading-0",
+        "media-with-text-text-1",
+        "media-with-text-button-2"
+      ],
+      "custom_css": [
+        ".img-fit,.md\\:img-fit {border-radius: 4px;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/250825_HT-FARBEN_WEBSITE_FOTOS_KOSCHIER-13_1230e526-d338-4cc7-8659-d82bb45c9200.jpg",
+        "video_external": "",
+        "video_description": "",
+        "video_autoplay": false,
+        "layout": "left",
+        "image_fit": "contain",
+        "media_width": 48,
+        "media_scale": 100,
+        "text_align": "text-start",
+        "color_scheme": "none",
+        "only_content_color_scheme": false
+      }
+    },
+    "testimonials_TrCTky": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_gJiNEe": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial": "<p>Die Farbe ist absolut spitze. Habe meine knallroten Wände mit nur zwei Anstrichen überstrichen. Wahnsinn. Kein Geruch, kein Spritzen, nur zu empfehlen!</p>",
+            "author": "Lena",
+            "author_info": "",
+            "author_image": "shopify://shop_images/woman-poolside-drink.jpg",
+            "show_star_rating": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_rwbfnU": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial": "<p>Bin absolut begeistert. Richtig schöne Farbe. Deckt super. Absolut zufrieden und würde sie immer weiterempfehlen und wieder kaufen.</p>",
+            "author": "Rico P.",
+            "author_info": "",
+            "author_image": "shopify://shop_images/man-on-new-york-city-bridge.jpg",
+            "show_star_rating": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_ntEnUa": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial": "<p>Streicht sich so toll, das kann man echt fast nebenbei machen. Spritzt nicht, riecht nicht, deckt perfekt. Im Schlafzimmer abends gestrichen und danach drin geschlafen, man riecht echt nichts.<br/>Nie wieder Baumarktfarbe!</p>",
+            "author": "Nina",
+            "author_info": "",
+            "author_image": "shopify://shop_images/grey-woman-on-steps.jpg",
+            "show_star_rating": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_Lw74Ga": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial": "<p>Ich habe es zum ersten Mal benutzt und werde es bestimmt nicht zum letzten Mal tun.Die Farbe lässt sich leicht auftragen, hat eine dichte Deckkraft und riecht nicht unangenehm.</p>",
+            "author": "Silke B.",
+            "author_info": "",
+            "author_image": "shopify://shop_images/woman-looking-down.jpg",
+            "show_star_rating": true,
+            "star_rating": 5
+          }
+        },
+        "testimonial_y8Tc7X": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial": "<p>Schöne warme Farbe, sehr zufrieden!! :)</p>",
+            "author": "Heike",
+            "author_info": "",
+            "author_image": "shopify://shop_images/young-woman-in-orange-shirt-with-pomegranate-tattoo.jpg",
+            "show_star_rating": true,
+            "star_rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_gJiNEe",
+        "testimonial_rwbfnU",
+        "testimonial_ntEnUa",
+        "testimonial_Lw74Ga",
+        "testimonial_y8Tc7X"
+      ],
+      "custom_css": [
+        ".section--padded,.section--padded-default {padding: calc(var(--section-gap) * var(--fluid-1-5)) 0; padding-top: 30px; padding-bottom: 30px;}"
+      ],
+      "name": "Testimonials",
+      "settings": {
+        "heading": "Erfahrungen unserer Kunden",
+        "show_quotes": true,
+        "testimonial_size": "h6",
+        "text_position": "justify-center",
+        "text_align": "text-center justify-center",
+        "nav_style": "slideshow_nav_lines",
+        "transition": "slide-fade",
+        "autoplay": true,
+        "slider_pause": false,
+        "autoplay_speed": 5,
+        "color_scheme": "3",
+        "full_width": true
+      }
+    },
+    "media_grid_zQ4aF9": {
+      "type": "media-grid",
+      "blocks": {
+        "media_4p6g33": {
+          "type": "media",
+          "settings": {
+            "link_url": "",
+            "columns": 1,
+            "rows": 1,
+            "subheading": "",
+            "title": "",
+            "heading_size": "h4",
+            "button_label": "",
+            "button_link": "",
+            "overlay_position": "justify-start items-end",
+            "text_alignment": "text-start",
+            "button_style": "btn btn--primary",
+            "tint_color": "#000000",
+            "tint_opacity": 0
+          }
+        },
+        "media_VjPqK9": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/5-2_1.png",
+            "link_url": "",
+            "columns": 1,
+            "rows": 1,
+            "subheading": "",
+            "title": "",
+            "heading_size": "h4",
+            "button_label": "",
+            "button_link": "",
+            "overlay_position": "justify-start items-end",
+            "text_alignment": "text-start",
+            "button_style": "btn btn--primary",
+            "tint_color": "#000000",
+            "tint_opacity": 0
+          }
+        },
+        "media_RGRXcE": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/Entwickelt_mit_Profis.png",
+            "link_url": "",
+            "columns": 1,
+            "rows": 1,
+            "subheading": "",
+            "title": "",
+            "heading_size": "h4",
+            "button_label": "",
+            "button_link": "",
+            "overlay_position": "justify-start items-end",
+            "text_alignment": "text-start",
+            "button_style": "btn btn--primary",
+            "tint_color": "#000000",
+            "tint_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "media_4p6g33",
+        "media_VjPqK9",
+        "media_RGRXcE"
+      ],
+      "disabled": true,
+      "name": "Media grid",
+      "settings": {
+        "title": "Nachhaltige Premiumfarben ohne schleifen",
+        "heading_align": "text-center",
+        "button_label": "",
+        "button_link": "",
+        "gallery_cols_max": 3,
+        "mobile_carousel": true,
+        "gallery_cols_min": "1",
+        "fixed_height_desktop": 350,
+        "fixed_height_mobile": 300,
+        "section_color_scheme": "none",
+        "color_scheme": "white",
+        "transparent_content_color": "#ffffff"
+      }
+    },
+    "product_list_UetiqA": {
+      "type": "product-list",
+      "custom_css": [
+        ".product-label-container {z-index: 1; display: none;}"
+      ],
+      "name": "Product list",
+      "settings": {
+        "title": "",
+        "heading_align": "text-start",
+        "view_all_url": "",
+        "product_list": [
+          "die-bunte",
+          "der-dichter-isolierfarbe",
+          "der-kraftige-fensterlack",
+          "fliesenlack",
+          "der-kraftige-gartenmobellack",
+          "der-kraftige-gartenzaunlack",
+          "der-kraftige-holzpaneellack",
+          "der-kraftige-mobellack",
+          "der-kraftige-turenlack",
+          "der-vorbereiter-grundierung",
+          "die-bunte-wandfarbe",
+          "die-dicke-streichputz",
+          "die-schutzende-fassadenfarbe",
+          "die-naturliche-wandfarbe",
+          "die-silke-fassadenfarbe"
+        ],
+        "layout": "carousel",
+        "card_size_mobile": "small",
+        "card_size": "small",
+        "show_highlight_products": true,
+        "show_promo_info": true,
+        "image_ratio": "fill",
+        "promo_title": "Alle Produkte aus unserem Haus!",
+        "content": "<p>Ob Lack oder Farbe, wir wissen genau was Qualität ausmacht und können auf mehr als <strong>80 Jahre Formulierung und Produktion</strong> zurückgreifen.<br/><br/>Bei <strong>Fragen zu unseren Produkten</strong> oder <strong>besondere Anwendungen</strong>, melde dich auch gern bei uns direkt und wir beraten gerne!</p>",
+        "link_url": "shopify://pages/contact",
+        "button_label": "Kontakt",
+        "color_scheme": "none",
+        "button_style": "btn btn--primary"
+      }
+    },
+    "media-grid": {
+      "type": "media-grid",
+      "blocks": {
+        "media-0": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/kaltbau.webp",
+            "link_url": "",
+            "columns": 2,
+            "rows": 2,
+            "subheading": "",
+            "title": "<p>Wien A</p>",
+            "heading_size": "h4",
+            "button_label": "",
+            "button_link": "/",
+            "overlay_position": "justify-start items-end",
+            "text_alignment": "text-start",
+            "button_style": "btn btn--primary",
+            "tint_color": "#000000",
+            "tint_opacity": 10
+          }
+        },
+        "media-1": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/landestheater.webp",
+            "link_url": "",
+            "columns": 1,
+            "rows": 1,
+            "subheading": "",
+            "title": "<p>Wien A</p>",
+            "heading_size": "h5",
+            "button_label": "",
+            "button_link": "/",
+            "overlay_position": "justify-start items-end",
+            "text_alignment": "text-start",
+            "button_style": "btn btn--primary",
+            "tint_color": "#000000",
+            "tint_opacity": 10
+          }
+        },
+        "media-2": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/burgtheater.webp",
+            "link_url": "",
+            "columns": 1,
+            "rows": 1,
+            "subheading": "",
+            "title": "<p>Wien A</p>",
+            "heading_size": "h5",
+            "button_label": "",
+            "button_link": "/",
+            "overlay_position": "justify-start items-end",
+            "text_alignment": "text-start",
+            "button_style": "btn btn--primary",
+            "tint_color": "#000000",
+            "tint_opacity": 10
+          }
+        },
+        "media-3": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/kaltbau.webp",
+            "link_url": "",
+            "columns": 2,
+            "rows": 1,
+            "subheading": "",
+            "title": "<p>Wien A</p>",
+            "heading_size": "h5",
+            "button_label": "",
+            "button_link": "/",
+            "overlay_position": "justify-start items-end",
+            "text_alignment": "text-start",
+            "button_style": "btn btn--primary",
+            "tint_color": "#000000",
+            "tint_opacity": 10
+          }
+        }
+      },
+      "block_order": [
+        "media-0",
+        "media-1",
+        "media-2",
+        "media-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Unsere Referenzen",
+        "heading_align": "text-start",
+        "button_label": "",
+        "button_link": "/",
+        "gallery_cols_max": 4,
+        "mobile_carousel": false,
+        "gallery_cols_min": "1",
+        "fixed_height_desktop": 180,
+        "fixed_height_mobile": 300,
+        "section_color_scheme": "none",
+        "color_scheme": "white",
+        "transparent_content_color": "#ffffff"
+      }
+    },
+    "featured_blog_H7KUr3": {
+      "type": "featured-blog",
+      "custom_css": [
+        ".img-fit,.md\\:img-fit {border-radius: 4px;}"
+      ],
+      "name": "Blog posts",
+      "settings": {
+        "title": "Unser Farbenratgeber",
+        "heading_align": "text-start",
+        "show_view_all": true,
+        "blog": "ratgeber",
+        "layout": "carousel",
+        "posts_to_show": 8,
+        "show_featured_image": true,
+        "show_tags": false,
+        "show_excerpt": true,
+        "show_author": false,
+        "show_date": true,
+        "show_button": false,
+        "color_scheme": "none",
+        "image_ratio": "1.77",
+        "button_style": "btn btn--primary"
+      }
+    },
+    "faq_zDUiqX": {
+      "type": "faq",
+      "blocks": {
+        "question_Ai9atn": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Produziert ihr eure Produkte selbst?",
+            "text": "<p>Ja, wir produzieren alle Farben selbst – und das seit Jahrzehnten.<br/><br/>Unsere Rezepturen haben wir über viele Jahre in Zusammenarbeit mit Profis<br/>entwickelt und laufend verbessert. Jede Charge durchläuft bei uns strenge<br/>Qualitätskontrollen, die wir ebenfalls im eigenen Haus durchführen.</p><p>Wir produzieren ausschließlich in Österreich und zu 100% selbst – dadurch wissen wir ganz genau, was in unseren Farben steckt und wozu sie fähig sind.<br/>Qualität, Sicherheit und Verlässlichkeit stehen bei uns an erster Stelle.</p>"
+          }
+        },
+        "question_7U9d3W": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Wieso sollte ich bei euch kaufen?",
+            "text": "<p><strong>Wir setzen auf Qualität statt Masse – und das aus voller Überzeugung.</strong><br/><br/>Als Hersteller mit eigener Produktion in Österreich sind wir nicht nur nah<br/>dran, sondern mittendrin: im Dialog mit unseren professionellen Kunden, mit<br/>direktem Feedback aus der Praxis und mit einem Team, das seine Produkte<br/>wirklich kennt.</p><p>Wir stülpen niemandem fertige Produkte über, sondern entwickeln gemeinsam<br/>mit Malern, Bauträgern und Verarbeitern – für echte Anforderungen, nicht für<br/>Marketing-Versprechen.</p><p>Auch wenn wir bei den Preisen großer Konzerne nicht immer mithalten können,<strong><br/>bei der Qualität tun wir es allemal</strong>, denn genau darauf liegt unser Fokus:</p><ul><li>Jede Farbe, jeder Lack ist ein Stück echte Handwerkskultur entwickelt von uns</li><li>Wir kennen jeden unserer Lieferanten</li><li>Wir stehen zu 100 % hinter jeder Charge</li></ul><p>Und: Unsere Mitarbeiter sind bei uns keine Nummer, sondern ein wertvoller Wertbeiträger eines jeden unserer Produkte – <strong>weil bei uns Menschen Farbe machen.</strong></p>"
+          }
+        },
+        "question_9jnFLK": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Fertigt ihr auch spezielle Farbtöne auf Wunsch an?",
+            "text": "<p>Ja, wir fertigen gerne Spezialfarbtöne nach deinen Wünschen (z. B. RAL, NCS oder anhand eines Musters). Bitte habe Verständnis, dass individuelle Mischungen von der Rückgabe ausgeschlossen sind und aufgrund technischer Grenzen nicht immer zu 100 % exakt, aber sehr nahe am gewünschten Farbton liegen.<br/>Zudem kann es bei Sondertönungen erforderlich sein, größere Gebindegrößen zu wählen, um die Farbdosierung präzise umsetzen zu können.<br/><br/>Für eine persönliche Beratung und ein Angebot kontaktiere uns einfach per E-Mail unter shop@ht-farbenlacke.com</p>"
+          }
+        },
+        "question_nDPamj": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Bietet ihr auch Beratung für größere Projekte oder Firmenkunden an?",
+            "text": "<p>Ja, unbedingt! Wir kommen ursprünglich aus dem Profi- und B2B-Bereich und sind dort auch heute noch aktiv. Der Webshop ist nur ein zusätzlicher Service – für größere Projekte oder Firmenkunden stehen wir dir weiterhin persönlich mit unserer Erfahrung und Beratung zur Seite.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_Ai9atn",
+        "question_7U9d3W",
+        "question_9jnFLK",
+        "question_nDPamj"
+      ],
+      "settings": {
+        "heading": "Das interessiert unsere Community",
+        "heading_align": "text-center",
+        "color_scheme": "none",
+        "full_width": true
+      }
+    },
+    "newsletter_iMwAtQ": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_kecgwh": {
+          "type": "heading",
+          "settings": {
+            "heading": "10% auf deinen ersten Anstrich!",
+            "heading_size": "h5"
+          }
+        },
+        "text_hYcNMp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Trage dich jetzt in unserem Newsletter ein</p>",
+            "enlarge_text": false
+          }
+        },
+        "form_Q7XM7A": {
+          "type": "form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_kecgwh",
+        "text_hYcNMp",
+        "form_Q7XM7A"
+      ],
+      "settings": {
+        "overlay_position": "justify-center",
+        "text_align": "text-center",
+        "image": "shopify://shop_images/adobe_555036928.png",
+        "color_scheme": "default",
+        "full_width": true,
+        "transparent_content_color": "#ffffff",
+        "tint_color": "#000000",
+        "tint_opacity": 10
+      }
+    }
+  },
+  "order": [
+    "navigation_slideshow_xQPzwc",
+    "new_banner_DFxVar",
+    "promo_strip_f4Cxmr",
+    "collection-list",
+    "media-with-text",
+    "testimonials_TrCTky",
+    "media_grid_zQ4aF9",
+    "product_list_UetiqA",
+    "media-grid",
+    "featured_blog_H7KUr3",
+    "faq_zDUiqX",
+    "newsletter_iMwAtQ"
+  ]
+}

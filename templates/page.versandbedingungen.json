@@ -1,0 +1,109 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_page_title": true,
+        "heading_align": "text-center"
+      }
+    },
+    "rich_text_dKJwQt": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_phQdCM": {
+          "type": "heading",
+          "settings": {
+            "heading": "Versandbedingungen",
+            "heading_size": "h2",
+            "heading_h1": false
+          }
+        },
+        "text_maXeYF": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Lieferzeiten</strong></p><ul><li>Österreich: ca. 2–3 Werktage</li><li>Deutschland: ca. 2–3 Werktage</li><li>Andere Länder: Versand findet grundsätzlich EU-Weit statt jedoc können Lieferzeiten variieren - kontaktieren Sie uns gern direkt bei Fragen</li></ul><p></p><p><strong>Versandkosten</strong><br/><br/>Die Versandpauschale beträgt <strong>4,90 €</strong> pro Bestellung – unabhängig vom Lieferland.<br/><br/>Ab einem Bestellwert von <strong>69 € liefern wir versandkostenfrei</strong>.</p><p><strong>Speditionsware & Sonderanfertigungen</strong><br/><br/>Bei größeren Bestellungen (z. B. Palettenware) oder individuell gemischten Farben kann sich die Lieferzeit verlängern. Wir informieren Sie in diesem Fall rechtzeitig.</p><p>⚠️ Wichtiger Hinweis: Bitte prüfen Sie die Ware unmittelbar nach Erhalt. Sollte die Lieferung beschädigt sein, kontaktieren Sie uns umgehend, damit wir schnell eine Lösung finden können.</p><h2></h2><h2>Beschädigte oder falsche Lieferung</h2><p>Sollte die Ware beschädigt angekommen sein oder Sie den falschen Artikel erhalten haben, kontaktieren Sie uns bitte per Mail an <a><strong>shop@hagentaler.de</strong></a>.<br/><br/>Wir sorgen selbstverständlich dafür, dass Sie den richtigen Artikel schnellstmöglich erhalten. In diesem Fall stellen wir Ihnen ein Rücksendeetikett zur Verfügung – für Sie entstehen keine Mehrkosten.</p><p>👉 Damit wir Ihr Anliegen zügig bearbeiten können, senden Sie bitte <strong>keine weiteren Nachrichten nach Eröffnung Ihres Tickets</strong>. Jede zusätzliche Nachricht reiht Ihr Ticket neu ein und verzögert die Bearbeitung. Wir melden uns umgehend, sobald es Neuigkeiten gibt. Vielen Dank für Ihr Verständnis!</p><h2>Rückgabe & Widerruf</h2><p>Sie können Ihre Bestellung innerhalb von <strong>14 Tagen ohne Angabe von Gründen</strong> zurückschicken (Widerrufsrecht beachten).<br/><br/>Bitte senden Sie die Ware an folgende Adresse:<br/><strong><br/>HT Farben & Lacke GmbH</strong><br/><strong>Hirschäckergasse 4<br/>2514 Traiskirchen<br/>Österreich<br/><br/></strong>Nach Eingang und Prüfung Ihrer Rücksendung erhalten Sie innerhalb weniger Tage eine entsprechende Gutschrift.</p><p>⚠️ <strong>Wichtiger Hinweis:</strong> Spezialfarbtöne, die nicht in unserem Onlineshop gelistet sind und individuell auf Auftrag gemischt wurden, sind vom Rückgaberecht ausgeschlossen.</p>",
+            "enlarge_text": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_phQdCM",
+        "text_maXeYF"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "text_position": "justify-center",
+        "text_align": "text-start",
+        "mob_center_text": true,
+        "wide": true,
+        "color_scheme": "none",
+        "full_width": true,
+        "prevent_animation": false
+      }
+    },
+    "contact_form_9Mdkhd": {
+      "type": "contact-form",
+      "blocks": {
+        "name_GJLQxK": {
+          "type": "name",
+          "settings": {
+            "required": true,
+            "half_width": true
+          }
+        },
+        "email_RcCDLx": {
+          "type": "email",
+          "settings": {
+            "required": true,
+            "half_width": true
+          }
+        },
+        "dropdown_H8WdKg": {
+          "type": "dropdown",
+          "settings": {
+            "title": "Grund für Retoure",
+            "options": "Falsches Produkt bestellt\nZuviel bestellt\nProdukt entspricht nicht den Anforderungen\nFalscher Farbton\nSonstiges",
+            "half_width": false
+          }
+        },
+        "body_YPXLAp": {
+          "type": "body",
+          "settings": {
+            "required": true,
+            "half_width": false
+          }
+        }
+      },
+      "block_order": [
+        "name_GJLQxK",
+        "email_RcCDLx",
+        "dropdown_H8WdKg",
+        "body_YPXLAp"
+      ],
+      "name": "Contact form",
+      "settings": {
+        "heading": "Widerruf hier einreichen",
+        "heading_align": "text-center",
+        "image_position": "top",
+        "color_scheme": "none",
+        "full_width": true,
+        "button_style": "btn btn--primary"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_dKJwQt",
+    "contact_form_9Mdkhd"
+  ]
+}

@@ -1,0 +1,92 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer Group",
+  "sections": {
+    "custom_liquid_TM9QH7": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "Custom HTML/Liquid",
+      "settings": {
+        "custom_liquid": "<div style=\"margin: 0; padding: 0;\">\n  <div style=\"\n    position: relative;\n    width: 100%;\n    overflow: hidden;\n    line-height: 0;\n  \">\n    <!-- Image -->\n    <img \n      src=\"https://cdn.shopify.com/s/files/1/0877/8557/0628/files/footerDesktopLarge__1.webp?v=1752053567\" \n      alt=\"Footer Image\" \n      style=\"width: 100%; display: block; height: auto;\">\n\n    <!-- Gradient overlay -->\n    <div style=\"\n      position: absolute;\n      top: 0;\n      left: 0;\n      right: 0;\n      bottom: 0;\n      background-image: linear-gradient(0deg, rgba(12, 12, 13, 0.8), transparent);\n      z-index: 1;\n      pointer-events: none;\n    \"></div>\n  </div>\n</div>",
+        "section_height": "tight",
+        "full_width": true,
+        "dividers": "none",
+        "prevent_animation": false
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "image_width": 90,
+            "heading": "HAGENTALER",
+            "text": "<p>Wir sind ein österreichisches Familienunternehmen mit eigener Produktion und langjähriger Erfahrung im Profibereich. Jetzt machen wir unsere Farben und Lacke auch für private Kundinnen und Kunden zugänglich – direkt, ehrlich und mit echter Kompetenz.</p>",
+            "button_label": "",
+            "button_link": "https://www.facebook.com/profile.php?id=61585574016825",
+            "enable_follow_on_shop": false,
+            "show_social": true,
+            "text_align": "text-start"
+          }
+        },
+        "link-list-1": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Entdecken",
+            "menu": "fu-teile-1"
+          }
+        },
+        "link-list-2": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Mehr Infos",
+            "menu": "footer"
+          }
+        },
+        "newsletter": {
+          "type": "newsletter",
+          "settings": {
+            "heading": "Newsletter",
+            "text": "<p>Exklusive Deals und Vorankündigen im Newsletter erhalten!</p>",
+            "image_1": "shopify://shop_images/ISO.png",
+            "image_2": "shopify://shop_images/Austria_1.png",
+            "collapse_mobile": false
+          }
+        }
+      },
+      "block_order": [
+        "text",
+        "link-list-1",
+        "link-list-2",
+        "newsletter"
+      ],
+      "custom_css": [
+        "img {max-width: 100%; height: 60px; vertical-align: top;}"
+      ],
+      "settings": {
+        "show_back_to_top": false,
+        "show_payment_icons": true,
+        "show_powered_by": false,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "secondary_menu": "",
+        "bg_color": "#090302",
+        "text_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_TM9QH7",
+    "footer"
+  ]
+}

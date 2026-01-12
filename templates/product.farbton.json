@@ -1,0 +1,531 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "custom_liquid_miL89R": {
+          "type": "custom-liquid",
+          "settings": {
+            "custom_liquid": "<div style=\"display: flex; align-items: center; gap: 8px; font-size: 14px; margin-bottom: px; margin-top: px;\n\">\n  <div style=\"color: #d4af37; display: flex; margin-bottom: 2px;\">\n    {% for i in (1..5) %}\n      <svg aria-hidden=\"false\" focusable=\"true\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M12 1.25C12.2855 1.25 12.5462 1.41205 12.6725 1.66803L15.5882 7.57485L22.1085 8.52789C22.3909 8.56917 22.6254 8.76717 22.7134 9.03868C22.8015 9.31018 22.7278 9.60812 22.5233 9.80727L17.8059 14.402L18.9192 20.8932C18.9675 21.1746 18.8518 21.459 18.6208 21.6268C18.3898 21.7946 18.0836 21.8167 17.8309 21.6838L12 18.6174L6.16908 21.6838C5.91639 21.8167 5.61017 21.7946 5.37919 21.6268C5.14821 21.459 5.03252 21.1746 5.08079 20.8932L6.1941 14.402L1.47669 9.80727C1.27223 9.60812 1.19852 9.31018 1.28656 9.03868C1.37459 8.76717 1.6091 8.56917 1.89152 8.52789L8.4118 7.57485L11.3275 1.66803C11.4538 1.41205 11.7145 1.25 12 1.25Z\" fill=\"#0C0C0D\"></path></svg>\n    {% endfor %}\n  </div>\n  <div style=\"color: #000;\">\n    Mehr als 10 tsd. begeisterte Kunden\n  </div>\n</div>"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "show_weight": false
+          }
+        },
+        "richtext_X8Y4ic": {
+          "type": "richtext",
+          "settings": {
+            "text": "<p>{{ product.metafields.custom.produktbeschreibung.value }}</p>"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_tax_and_shipping": true
+          }
+        },
+        "product-labels": {
+          "type": "product-labels",
+          "settings": {
+            "show_variant_icon": true
+          }
+        },
+        "inventory_status_U37pfm": {
+          "type": "inventory-status",
+          "settings": {
+            "show_indicator_bar": false,
+            "show_urgency_message": true,
+            "text_very_low": "<p>- Almost gone!</p>",
+            "text_low": "<p>- Hurry while stocks last!</p>",
+            "text_normal": "",
+            "text_no_stock": "",
+            "text_no_stock_backordered": "<p>Backordered</p>"
+          }
+        },
+        "custom_liquid_nqL8FV": {
+          "type": "custom-liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"project-selector\">\n  <p><strong>Wofür brauchst du die Farbe? Wähle dein Projekt:</strong></p>\n\n  <div class=\"project-buttons\">\n    <button data-filter=\"tueren\">Türen</button>\n    <button data-filter=\"kueche\">Küche</button>\n    <button data-filter=\"fliesen\">Fliesen</button>\n    <button data-filter=\"moebel\">Möbel</button>\n    <button data-filter=\"waende\">Wände</button>\n    <button data-filter=\"fassade\">Fassade</button>\n    <button data-filter=\"holzpaneele\">Holzpaneele</button>\n    <button data-filter=\"gartenmoebel\">Gartenmöbel</button>\n    <button data-filter=\"fenster\">Fenster</button>\n    <button data-filter=\"gartenzaun\">Gartenzaun</button>\n    <button data-filter=\"metall\">Metall</button>\n\n    <button data-filter=\"all\" class=\"active\">Alle anzeigen</button>\n  </div>\n</div>\n\n<script>\n(function () {\n  // 1) Finde den Variant-Picker Block im DOM (robust)\n  function findProductTypeOptionElements() {\n    const possibleLegends = Array.from(\n      document.querySelectorAll('legend, .variant-picker__label, .product-form__input label, fieldset legend')\n    )\n      .filter(el => el && el.textContent)\n      .map(el => ({ el, text: el.textContent.trim().toLowerCase() }));\n\n    const targetLegend = possibleLegends.find(x =>\n      x.text.includes('produkttyp') || x.text === 'produkt'\n    );\n\n    if (!targetLegend) return [];\n\n    const fieldset = targetLegend.el.closest('fieldset') || targetLegend.el.parentElement;\n    if (!fieldset) return [];\n\n    const labels = Array.from(fieldset.querySelectorAll('label'))\n      .filter(l => l.textContent && l.textContent.trim().length > 0);\n\n    const buttons = Array.from(fieldset.querySelectorAll('button'))\n      .filter(b => b.textContent && b.textContent.trim().length > 0);\n\n    return labels.length ? labels : buttons;\n  }\n\n  // 2) Mapping: Projekt -> welche Produkttyp-Texte dürfen sichtbar sein?\n  // Wir matchen auf Schlüsselwörter im Varianten-Text.\n  const rules = {\n    // Türen -> Türenlack\n    tueren: [/türenlack/i, /tuerenlack/i, /t\\u00fcrenlack/i],\n\n    // Küche -> Möbellack\n    kueche: [/möbellack/i, /moebellack/i],\n\n    // Fliesen -> Fliesenlack\n    fliesen: [/fliesenlack/i],\n\n    // Möbel -> Möbellack\n    moebel: [/möbellack/i, /moebellack/i],\n\n    // Wände -> Die Edle, Die Natürliche, Die Bunte (Wandfarbe)\n    // (Wir filtern bewusst nach den Namensbestandteilen)\n    waende: [/die\\s+edle/i, /die\\s+natürliche/i, /die\\s+natürliche/i, /die\\s+natuerliche/i, /die\\s+bunte/i],\n\n    // Fassade -> Die Schützende\n    fassade: [/die\\s+schützende/i, /die\\s+schützende/i, /die\\s+schuetzende/i],\n\n    // Holzpaneele -> Holzpaneellack\n    holzpaneele: [/holzpaneellack/i],\n\n    // Gartenmöbel -> Gartenmöbellack, Gartenzaunlack\n    gartenmoebel: [/gartenmöbellack/i, /gartenmoebellack/i, /gartenzaunlack/i],\n\n    // Fenster -> Fensterlack\n    fenster: [/fensterlack/i],\n\n    // Gartenzaun -> Gartenzaunlack\n    gartenzaun: [/gartenzaunlack/i],\n\n    // Metall -> Metalllack 3in1\n    metall: [/metalllack/i, /3\\s*in\\s*1/i, /3in1/i]\n  };\n\n  function applyFilter(filterKey) {\n    const opts = findProductTypeOptionElements();\n    if (!opts.length) {\n      console.warn('Keine Produkttyp-Optionen gefunden – prüfe die Label-Texte (Produkt/Produkttyp).');\n      return;\n    }\n\n    // Alle anzeigen\n    if (filterKey === 'all') {\n      opts.forEach(el => { el.style.display = ''; });\n      return;\n    }\n\n    const patterns = rules[filterKey] || [];\n    opts.forEach(el => {\n      const t = el.textContent.trim();\n      const ok = patterns.some(re => re.test(t));\n      el.style.display = ok ? '' : 'none';\n    });\n  }\n\n  // 3) Button-Clicks verdrahten\n  document.querySelectorAll('.project-buttons button').forEach(btn => {\n    btn.addEventListener('click', () => {\n      document.querySelectorAll('.project-buttons button').forEach(b => b.classList.remove('active'));\n      btn.classList.add('active');\n      applyFilter(btn.dataset.filter);\n    });\n  });\n\n  // Default\n  applyFilter('all');\n})();\n</script>\n\n<style>\n.project-buttons {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 8px;\n  margin-bottom: 12px;\n}\n\n.project-buttons button {\n  padding: 8px 14px;\n  border: 1px solid #000;\n  background: #fff;\n  cursor: pointer;\n  border-radius: 999px;\n  font-size: 14px;\n  line-height: 1.1;\n}\n\n.project-buttons button.active {\n  background: #000;\n  color: #fff;\n}\n</style>"
+          }
+        },
+        "variant_picker_UW4YWE": {
+          "type": "variant-picker",
+          "settings": {
+            "selector_style": "buttons",
+            "enable_dynamic_availability": false,
+            "dynamic_availability_downwards": false,
+            "show_backorder_text": true,
+            "enable_size_chart": false,
+            "size_chart_variant": "",
+            "size_chart_page": ""
+          }
+        },
+        "buy-buttons": {
+          "type": "buy-buttons",
+          "settings": {
+            "show_qty_selector": false,
+            "enable_dynamic_checkout": false,
+            "show_pickup_availability": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "message-1": {
+          "type": "message",
+          "disabled": true,
+          "settings": {
+            "icon": "clock",
+            "title": "<p><strong>Popular right now<br/></strong>Lots of people have looked at this recently</p>",
+            "close": "once",
+            "show_over_media": true,
+            "visibility_duration": 4,
+            "bg_color": "#e4edfa",
+            "text_color": "#1a66d2"
+          }
+        },
+        "payment_methods_HEUYYn": {
+          "type": "payment-methods",
+          "settings": {
+            "title": "Zahlung & Sicherheit",
+            "title1": "",
+            "show_payment_icons": true,
+            "text1": "",
+            "title2": "",
+            "text2": "<p>Ihre Zahlungsinformationen werden sicher verarbeitet. </p>"
+          }
+        },
+        "complementary_4pMiV9": {
+          "type": "complementary",
+          "settings": {
+            "heading": "Passend dazu",
+            "products_to_show": 4,
+            "layout": "list"
+          }
+        }
+      },
+      "block_order": [
+        "custom_liquid_miL89R",
+        "title",
+        "richtext_X8Y4ic",
+        "price",
+        "product-labels",
+        "inventory_status_U37pfm",
+        "custom_liquid_nqL8FV",
+        "variant_picker_UW4YWE",
+        "buy-buttons",
+        "message-1",
+        "payment_methods_HEUYYn",
+        "complementary_4pMiV9"
+      ],
+      "custom_css": [
+        ".dropdown-arrow {margin-left: 10px; transition: transform 0.2s ease; display: none;}",
+        ".product-label--sale {background-color: rgb(var(--sale-label-bg-color)); color: rgb(var(--sale-label-text-color)); border-radius: 4px; font-weight: bold;}",
+        ".product-info__block,.product-info__block--sm,.product-details__block {margin: var(--product-info-block-margin) 0; margin-top: 1rem; margin-bottom: 1rem;}"
+      ],
+      "settings": {
+        "stick_on_scroll": true,
+        "select_first_variant": true,
+        "sticky_atc_panel": true,
+        "sticky_atc_position": "end",
+        "sticky_atc_mobile": true,
+        "media_layout": "slider",
+        "media_size": "default",
+        "media_ratio": "natural",
+        "media_crop": "none",
+        "enable_video_looping": false,
+        "enable_zoom": false,
+        "zoom_mode": "lightbox",
+        "enable_lightbox_mobile": true,
+        "hover_zoom": "medium",
+        "stacked_scroll": "always",
+        "underline_active": false,
+        "media_arrows": "desktop",
+        "show_slide_count": true,
+        "media_thumbs": "desktop",
+        "lightbox_thumbnails": true,
+        "thumb_ratio": "1",
+        "thumb_crop": "none",
+        "border_color": "#ffffff",
+        "bg_color": "#ffffff",
+        "enable_media_grouping": true,
+        "media_grouping_option": "Color,Colour,Couleur,Farbe"
+      }
+    },
+    "details": {
+      "type": "product-details",
+      "blocks": {
+        "highlight-text": {
+          "type": "highlight-text",
+          "settings": {
+            "title": "{{ product.metafields.custom.highlight_titel.value }}",
+            "text": "<p>{{ product.metafields.custom.highlight_beschreibung.value }}</p>"
+          }
+        },
+        "tabs": {
+          "type": "tabs",
+          "settings": {
+            "style": "collapsible",
+            "open_first": false,
+            "show_description": true,
+            "show_reviews": false,
+            "custom_reviews": "",
+            "show_specification": false,
+            "spec_metafields": "",
+            "spec_right_align": false,
+            "spec_show_empty_metafields": true,
+            "spec_empty_field_text": "-",
+            "tab_1_title": "Versand & Retoure",
+            "tab_1_text": "<p><strong>Lieferung:</strong></p><p>Unsere Standardlieferung nach Deutschland ist ab €39, nach Österreich, Frankreich, Italien, Belgien oder in die Niederlande ab €69 kostenlos.</p><p><strong>Rücksendung:</strong></p><p>Eine Rücksendung aus Deutschland kostet 4,90 €.<br/>Eine Rücksendung aus Österreich kostet 12,90 €.</p><p>Bitte klebe einfach das Rücksendelabel, welches du per Mail erhältst, außen auf deine Rücksendung. Damit geht die Rücksendung immer an die richtige Adresse.</p>",
+            "tab_1_page": "",
+            "tab_2_title": "Technische Informationen",
+            "tab_2_text": "<p>{{ product.metafields.custom.technische_informationen | metafield_tag }}</p>",
+            "tab_2_page": "",
+            "tab_3_title": "",
+            "tab_3_text": "",
+            "tab_3_page": ""
+          }
+        }
+      },
+      "block_order": [
+        "highlight-text",
+        "tabs"
+      ],
+      "settings": {}
+    },
+    "icons_with_text_mbMQtA": {
+      "type": "icons-with-text",
+      "blocks": {
+        "item_HEBybM": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "custom_icon": "shopify://shop_images/delivery.png",
+            "heading": "Kostenloser Versand",
+            "text": "<p>ab Bestellungen über 69€</p>",
+            "link": ""
+          }
+        },
+        "item_9GUHY3": {
+          "type": "item",
+          "settings": {
+            "icon": "price_tag",
+            "custom_icon": "shopify://shop_images/paint-bucket.png",
+            "heading": "Einfach alles streichen",
+            "text": "<p>ohne schleifen</p>",
+            "link": ""
+          }
+        },
+        "item_Rt6pd4": {
+          "type": "item",
+          "settings": {
+            "icon": "return",
+            "custom_icon": "shopify://shop_images/mp-icon-heart.svg",
+            "heading": "Premiumqualität",
+            "text": "<p>für jeden Untergrund</p>",
+            "link": ""
+          }
+        },
+        "item_QtcfNM": {
+          "type": "item",
+          "settings": {
+            "icon": "chat_bubble",
+            "custom_icon": "shopify://shop_images/map.png",
+            "heading": "Produziert & hergestellt",
+            "text": "<p>ausschließlich in Österreich</p>",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_HEBybM",
+        "item_9GUHY3",
+        "item_Rt6pd4",
+        "item_QtcfNM"
+      ],
+      "name": "Icons with text",
+      "settings": {
+        "heading": "",
+        "heading_align": "text-center",
+        "icon_size": 64,
+        "title_type_scale": "medium",
+        "text_type_scale": "medium",
+        "icon_position": "above",
+        "mobile_stack": false,
+        "section_height": "medium",
+        "color_scheme": "none",
+        "full_width": true,
+        "dividers": "none",
+        "prevent_animation": false
+      }
+    },
+    "1750861354d77db4b7": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_RUg79j": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_RUg79j"
+      ],
+      "settings": {
+        "full_width": false
+      }
+    },
+    "media_with_text_VGWwhm": {
+      "type": "media-with-text",
+      "blocks": {
+        "heading_7Fae8i": {
+          "type": "heading",
+          "settings": {
+            "heading": "Qualität die man spürt",
+            "heading_size": "h3",
+            "heading_h1": false
+          }
+        },
+        "text_PdHKGw": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Hagentaler ist kein Konzern mit Sitz irgendwo – wir sind ein echtes Familienunternehmen, geführt von Vater und Sohn. Gemeinsam mit unserem Team – Menschen, in deren Adern sprichwörtlich Farbe fließt – geben wir täglich unser Bestes für <strong>Qualität, auf die man sich verlassen kann</strong>.</p><p>Die Marke Hagentaler gibt es schon seit vielen Jahrzehnten. Wir haben sie <strong>2008 übernommen</strong>, weil wir an ehrliche Produkte glauben – und an den Wert, wenn jemand mit seinem Namen dahintersteht. Was wir tun, tun wir mit Überzeugung: Farben und Lacke, die bestehen. Beratung, die ehrlich ist. Und Service, bei dem man merkt, dass hier Menschen am Werk sind – nicht nur Systeme.</p>",
+            "enlarge_text": false
+          }
+        },
+        "button_NAyqVK": {
+          "type": "button",
+          "settings": {
+            "button_label": "Unsere Geschichte",
+            "button_link": "shopify://pages/uber-uns",
+            "button_style": "btn btn--primary"
+          }
+        }
+      },
+      "block_order": [
+        "heading_7Fae8i",
+        "text_PdHKGw",
+        "button_NAyqVK"
+      ],
+      "name": "Media with text",
+      "settings": {
+        "image": "shopify://shop_images/250825_HT-FARBEN_WEBSITE_FOTOS_KOSCHIER-09.jpg",
+        "video_external": "",
+        "video_description": "",
+        "video_autoplay": false,
+        "layout": "left",
+        "image_fit": "contain",
+        "media_width": 50,
+        "media_scale": 100,
+        "text_align": "text-start",
+        "color_scheme": "none",
+        "only_content_color_scheme": false
+      }
+    },
+    "product_list_YHVki6": {
+      "type": "product-list",
+      "name": "Product list",
+      "settings": {
+        "title": "Das Malerzubehör von Hagentaler",
+        "heading_align": "text-start",
+        "view_all_url": "",
+        "product_list": [
+          "klebeband-kopie",
+          "farbwanne",
+          "handschuhe-kopie",
+          "griff-farbroller-gross",
+          "griff-farbroller-klein",
+          "farbwalze-klein"
+        ],
+        "layout": "carousel",
+        "card_size_mobile": "small",
+        "card_size": "small",
+        "show_highlight_products": true,
+        "show_promo_info": false,
+        "image_ratio": "fill",
+        "promo_title": "A headline to grab attention",
+        "content": "<p>Use this card with an image to highlight your product list or introduce a promotion.</p>",
+        "link_url": "",
+        "button_label": "Button",
+        "color_scheme": "2",
+        "button_style": "btn btn--primary"
+      }
+    },
+    "recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_align": "text-start",
+        "layout": "carousel",
+        "card_size_mobile": "small",
+        "card_size": "small",
+        "products_to_show": 8
+      }
+    },
+    "faq_mPyKrA": {
+      "type": "faq",
+      "blocks": {
+        "category_pBVqrz": {
+          "type": "category",
+          "settings": {
+            "text": "Zum Produkt"
+          }
+        },
+        "question_KHf7Tk": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Welche Farbe ist die richtige für mein Projekt?",
+            "text": "<p>Die Wahl der richtigen Farbe hängt stark von dem zu streichenden Material (z.B. Holz, Metall, Wand, Fliesen) und der Beanspruchung der Oberfläche ab. </p><p>In unserem Shop findest du detaillierte Produktbeschreibungen, die dir bei der Auswahl helfen. Für eine individuelle Beratung, welches Produkt aus unserem Sortiment – von Wandfarben über Lacke bis hin zu Spezialbeschichtungen – optimal für Ihr Vorhaben geeignet ist, kontaktiere uns gerne per E-Mail. </p><p>Wir bei Hagentaler legen großen Wert auf kompetente Beratung, um sicherzustellen, dass du das perfekte Ergebnis erzielst!</p>"
+          }
+        },
+        "question_3ytMmE": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Sind die Farben und Lacke von Hagentaler umweltfreundlich?",
+            "text": "<p>Nachhaltigkeit und Umweltverträglichkeit sind uns bei Hagentaler besonders wichtig. Viele unserer Produkte – vor allem unsere modernen, wasserbasierten Lacke und Wandfarben – sind schadstoffarm, geruchsarm und erfüllen hohe Umweltstandards.</p><p>Umweltfreundliche Produkte kennzeichnen wir klar in den Produktbeschreibungen.<br/><br/>Wenn du gezielt nach nachhaltigen Optionen suchst oder Fragen zu Inhaltsstoffen hast, beraten wir dich gerne persönlich.</p>"
+          }
+        },
+        "question_ha8jV6": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Entwickelt ihr eure Farben selbst?",
+            "text": "<p><strong>Ja – und darauf sind wir besonders stolz.</strong><br/><br/>Wir haben eine eigene <strong>Produktentwicklung im Haus</strong> und arbeiten seit jeher eng mit <strong>professionellen Verarbeitern</strong> wie Malern, Spenglern und Bauträgern zusammen. Unsere Rezepturen wurden gemeinsam mit diesen Profis entwickelt – direkt aus der Praxis für die Praxis.</p><p>Weil wir <strong>täglich im Austausch mit unseren Anwendern stehen</strong>, fließt ihr Feedback unmittelbar in unsere Weiterentwicklung ein. So können wir unsere Farben und Lacke <strong>kontinuierlich verbessern</strong> und unser Sortiment zielgerichtet erweitern – nah an den tatsächlichen Anforderungen auf der Baustelle oder im Handwerk.</p>"
+          }
+        },
+        "question_JfCNhA": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Produziert ihr eure Farben selbst?",
+            "text": "<p>Ja, wir produzieren alle Farben selbst – und das seit Jahrzehnten.<br/><br/>Unsere Rezepturen haben wir über viele Jahre in Zusammenarbeit mit Profis entwickelt und laufend verbessert. Jede Charge durchläuft bei uns strenge Qualitätskontrollen, die wir ebenfalls im eigenen Haus durchführen.</p><p>Wir produzieren ausschließlich in Österreich und zu 100% selbst – dadurch wissen wir ganz genau, was in unseren Farben steckt und wozu sie fähig sind. Qualität, Sicherheit und Verlässlichkeit stehen bei uns an erster Stelle.</p>"
+          }
+        },
+        "question_d8f8KU": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Fertigt ihr auch spezielle Farbtöne auf Wunsch an?",
+            "text": "<p>Ja, gerne fertigen wir auch Sonderfarbtöne auf Anfrage an.<br/><br/>Wenn du einen speziellen Farbton suchst, kontaktiere uns einfach direkt per E-Mail und beschreibe möglichst genau, welche Farbe du dir vorstellst – idealerweise mit einem Farbfächer, RAL-Ton oder Beispielbild.</p><p>Bitte beachte: Da es sich um eine Einzelfertigung handelt, sind Sonderfarben vom Umtausch oder der Rückgabe ausgeschlossen.</p>"
+          }
+        },
+        "category_cwxpae": {
+          "type": "category",
+          "settings": {
+            "text": "Zum Versand"
+          }
+        },
+        "question_MKxx9m": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Wie lange dauert der Versand und was kostet er?",
+            "text": "<p>Wir bemühen uns, <strong>deine Bestellung so schnell wie möglich</strong> zu bearbeiten und zu versenden. Die genauen <strong>Lieferzeiten und Versandkosten</strong> können je nach Bestellumfang und Lieferadresse variieren.</p><p>Detaillierte Infos zu unseren Versandkonditionen – für Lieferungen innerhalb Österreichs und ins Ausland – findest du auf unserer Seite <strong>„Versand und Zahlung“</strong> oder direkt im Bestellprozess, wo alles transparent für dich angezeigt wird.</p><p>Wir arbeiten mit <strong>zuverlässigen Versandpartnern</strong>, um sicherzustellen, dass deine Farben und Lacke <strong>pünktlich und unbeschädigt</strong> bei dir ankommen.</p>"
+          }
+        },
+        "question_zetaqr": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Was mache ich, wenn ich mit einem Produkt nicht zufrieden bin oder eine Reklamation habe?",
+            "text": "<p><strong>Deine Zufriedenheit hat für uns oberste Priorität.</strong><br/><br/>Wenn du mit einem Produkt nicht zufrieden bist oder einen Grund zur Reklamation hast, melde dich bitte direkt bei unserem <strong>Kundenservice</strong> – am besten per E-Mail.</p><p>Du kannst Produkte innerhalb von <strong>1 Monat nach dem Kauf</strong> an uns zurücksenden – ganz ohne Angabe von Gründen. Halte bitte deine <strong>Bestellnummer</strong> bereit, damit wir dein Anliegen schnell und unkompliziert bearbeiten können. Gemeinsam finden wir ganz bestimmt eine <strong>passende Lösung</strong>.</p>"
+          }
+        },
+        "question_xQKEtP": {
+          "type": "question",
+          "settings": {
+            "icon": "none",
+            "heading": "Können Farben und Lacke auch vor Ort abgeholt werden?",
+            "text": "<p>Ja, wir haben vier Filialen – aktuell jedoch nur in Österreich. Dort kannst du deine Farben und Lacke direkt abholen:</p><ul><li><strong>Wien</strong> – Traisengasse 27, 1200 Wien</li><li><strong>Traiskirchen</strong> – Hirschäckergasse 4, 2514 Traiskirchen </li><li><strong>Salzburg</strong> – Münchner Bundesstraße 37, 5020 Salzburg </li><li><strong>Graz</strong> (Hagentaler by Felkitsch) – Alte Poststraße 142, 8020 Graz</li></ul><p>Bitte beachte, dass wir unterschiedliche Öffnungszeiten pro Filiale haben.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "category_pBVqrz",
+        "question_KHf7Tk",
+        "question_3ytMmE",
+        "question_ha8jV6",
+        "question_JfCNhA",
+        "question_d8f8KU",
+        "category_cwxpae",
+        "question_MKxx9m",
+        "question_zetaqr",
+        "question_xQKEtP"
+      ],
+      "name": "Collapsible content",
+      "settings": {
+        "heading": "Häufige Fragen",
+        "heading_align": "text-center",
+        "color_scheme": "none",
+        "full_width": true
+      }
+    },
+    "newsletter_6zgtAg": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_Ej49CB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Newsletter beitreten",
+            "heading_size": "h4"
+          }
+        },
+        "text_4869kQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Erhalte 10% auf deinen ersten Anstrich!</p>",
+            "enlarge_text": true
+          }
+        },
+        "form_D8LdUG": {
+          "type": "form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_Ej49CB",
+        "text_4869kQ",
+        "form_D8LdUG"
+      ],
+      "name": "Email signup",
+      "settings": {
+        "overlay_position": "justify-center",
+        "text_align": "text-center",
+        "image": "shopify://shop_images/adobe_555036928.png",
+        "color_scheme": "default",
+        "full_width": true,
+        "transparent_content_color": "#ffffff",
+        "tint_color": "#000000",
+        "tint_opacity": 20
+      }
+    }
+  },
+  "order": [
+    "main",
+    "details",
+    "icons_with_text_mbMQtA",
+    "1750861354d77db4b7",
+    "media_with_text_VGWwhm",
+    "product_list_YHVki6",
+    "recommendations",
+    "faq_mPyKrA",
+    "newsletter_6zgtAg"
+  ]
+}

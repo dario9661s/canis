@@ -1,0 +1,295 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header Group",
+  "sections": {
+    "announcement": {
+      "type": "announcement",
+      "blocks": {
+        "announcement-1": {
+          "type": "announcement",
+          "settings": {
+            "text": "<p><strong>Kostenloser Expressversand ab 99€</strong></p>"
+          }
+        },
+        "announcement-2": {
+          "type": "announcement",
+          "settings": {
+            "text": "<p><strong>Naturfarbe direkt vom Hersteller</strong></p>"
+          }
+        },
+        "announcement_pmz7rX": {
+          "type": "announcement",
+          "settings": {
+            "text": "<p><strong>Nachhaltige Premiumfarben</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "announcement-1",
+        "announcement-2",
+        "announcement_pmz7rX"
+      ],
+      "disabled": true,
+      "settings": {
+        "link1": "",
+        "link1_label": "",
+        "link2": "",
+        "link2_label": "",
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "bg_color": "#f4f2ec",
+        "text_color": "#090302",
+        "text_type_scale": "small",
+        "read_time": 7
+      }
+    },
+    "new_announcement_YLTeNi": {
+      "type": "new-announcement",
+      "blocks": {
+        "slide_iPyCfG": {
+          "type": "slide",
+          "settings": {
+            "slide_text": "Kostenloser Versand ab 69€",
+            "image": "shopify://shop_images/delivery.png",
+            "slide_link": ""
+          }
+        },
+        "slide_3HJUEq": {
+          "type": "slide",
+          "settings": {
+            "slide_text": "Farbe direkt vom Hersteller",
+            "image": "shopify://shop_images/varnish.png",
+            "slide_link": ""
+          }
+        },
+        "slide_CpmaYm": {
+          "type": "slide",
+          "settings": {
+            "slide_text": "Premiumqualität für Profis und DYI",
+            "image": "shopify://shop_images/recycle.png",
+            "slide_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_iPyCfG",
+        "slide_3HJUEq",
+        "slide_CpmaYm"
+      ],
+      "name": "New Announcement",
+      "settings": {
+        "background_color": "#f4f2ec",
+        "top_spacing_desktop": 0,
+        "bottom_spacing_desktop": 0,
+        "top_spacing_mobile": 0,
+        "bottom_spacing_mobile": 0
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "pills_zeRyUN": {
+          "type": "pills",
+          "disabled": true,
+          "settings": {
+            "title": "Projekt",
+            "collection_images": "large",
+            "collection_use_product_image": true,
+            "promo_position": "bottom",
+            "promo_min_height": 200,
+            "promo_text_color": "#ffffff",
+            "promo_tint_color": "#000000",
+            "promo_tint_opacity": 20,
+            "promo1_content": "",
+            "promo1_link_url": "",
+            "promo1_text_size": 16,
+            "promo1_text_width": 100,
+            "promo1_text_alignment": "justify-center items-center text-center",
+            "promo2_content": "",
+            "promo2_link_url": "",
+            "promo2_text_size": 16,
+            "promo2_text_width": 100,
+            "promo2_text_alignment": "justify-center items-center text-center",
+            "promo3_content": "",
+            "promo3_link_url": "",
+            "promo3_text_size": 16,
+            "promo3_text_width": 100,
+            "promo3_text_alignment": "justify-center items-center text-center"
+          }
+        },
+        "columns_LFCEUQ": {
+          "type": "columns",
+          "settings": {
+            "title": "Projekte",
+            "collection_images": "large",
+            "collection_use_product_image": false,
+            "collection_circle_image": true,
+            "show_underline": true,
+            "promo_position": "right",
+            "promo_min_height": 260,
+            "promo_text_color": "#090302",
+            "promo_tint_color": "#000000",
+            "promo_tint_opacity": 20,
+            "promo1_content": "",
+            "promo1_link_url": "",
+            "promo1_text_size": 16,
+            "promo1_text_width": 100,
+            "promo1_text_alignment": "justify-center items-start text-center",
+            "promo2_content": "",
+            "promo2_link_url": "",
+            "promo2_text_size": 16,
+            "promo2_text_width": 100,
+            "promo2_text_alignment": "justify-center items-center text-center",
+            "promo3_content": "",
+            "promo3_link_url": "",
+            "promo3_text_size": 16,
+            "promo3_text_width": 100,
+            "promo3_text_alignment": "justify-center items-center text-center",
+            "badge1_color": "#e8f6ea",
+            "badge1_link": "",
+            "badge1_text": "",
+            "badge2_color": "#000000",
+            "badge2_link": "",
+            "badge2_text": "",
+            "badge3_color": "#000000",
+            "badge3_link": "",
+            "badge3_text": ""
+          }
+        },
+        "columns_rN9rJc": {
+          "type": "columns",
+          "settings": {
+            "title": "Produkte",
+            "collection_images": "large",
+            "collection_use_product_image": false,
+            "collection_circle_image": true,
+            "show_underline": true,
+            "promo_position": "bottom",
+            "promo_min_height": 200,
+            "promo_text_color": "#ffffff",
+            "promo_tint_color": "#000000",
+            "promo_tint_opacity": 20,
+            "promo1_content": "",
+            "promo1_link_url": "",
+            "promo1_text_size": 16,
+            "promo1_text_width": 100,
+            "promo1_text_alignment": "justify-center items-center text-center",
+            "promo2_content": "",
+            "promo2_link_url": "",
+            "promo2_text_size": 16,
+            "promo2_text_width": 100,
+            "promo2_text_alignment": "justify-center items-center text-center",
+            "promo3_content": "",
+            "promo3_link_url": "",
+            "promo3_text_size": 16,
+            "promo3_text_width": 100,
+            "promo3_text_alignment": "justify-center items-center text-center",
+            "badge1_color": "#000000",
+            "badge1_link": "",
+            "badge1_text": "",
+            "badge2_color": "#000000",
+            "badge2_link": "",
+            "badge2_text": "",
+            "badge3_color": "#000000",
+            "badge3_link": "",
+            "badge3_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "pills_zeRyUN",
+        "columns_LFCEUQ",
+        "columns_rN9rJc"
+      ],
+      "custom_css": [
+        ".search__input {--input-text-color: white; padding-inline-start: 54px; padding-inline-end: 54px; border: 0; border-radius: var(--input-lg-border-radius, var(--input-border-radius)); background-color: #f4f2ec; color: rgb(var(--text-color)); font-size: var(--body-font-size); line-height: 1em; text-transform: initial;}",
+        ".main-nav__collection-image-circle {border-radius: 4px;}"
+      ],
+      "settings": {
+        "enable_sticky": true,
+        "mobile_menu_position": "burger-right",
+        "logo_text": "HAGENTALER",
+        "logo_type_scale": "2",
+        "logo": "shopify://shop_images/Hagentaler_Logo_-_HAGENTALER.png",
+        "logo_width": 300,
+        "logo_h1": false,
+        "logo_center": true,
+        "enable_search": true,
+        "minimise_search_mobile": false,
+        "minimise_search_desktop": true,
+        "menu": "main-menu",
+        "menu_center": true,
+        "repeat_links": true,
+        "menu_featured_link": "Sale",
+        "quicklinks_menu": "",
+        "cta_show": false,
+        "cta_icon": "chat_bubble",
+        "cta_label": "Live Beratung",
+        "cta_link": "",
+        "cta_border_color": "#0061a8",
+        "cta_bg_color": "#0061a8",
+        "cta_text_color": "#090302",
+        "bg_color": "#ffffff",
+        "text_color": "#070707",
+        "accent_color": "#f6f6f0"
+      }
+    },
+    "promo-strip": {
+      "type": "promo-strip",
+      "blocks": {
+        "heading-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Announce a promotion",
+            "heading_size": "h6",
+            "show_on_mobile": true,
+            "show_on_desktop": true
+          }
+        },
+        "text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Share something special with your customers.</p>",
+            "enlarge_text": false,
+            "show_on_mobile": true,
+            "show_on_desktop": true
+          }
+        },
+        "discount-2": {
+          "type": "discount",
+          "settings": {
+            "discount_code": "DISCOUNTCODE"
+          }
+        }
+      },
+      "block_order": [
+        "heading-0",
+        "text-1",
+        "discount-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_height": "xsmall",
+        "color_scheme": "2",
+        "full_width": true,
+        "dividers": "border-bottom",
+        "prevent_animation": true
+      }
+    }
+  },
+  "order": [
+    "announcement",
+    "new_announcement_YLTeNi",
+    "header",
+    "promo-strip"
+  ]
+}

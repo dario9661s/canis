@@ -1,0 +1,185 @@
+<style>
+    #shopify-section-{{ section.id }} {
+        background-color: {{ section.settings.background_color }};
+        margin-top: {{ section.settings.top_spacing_desktop | append: 'px' }};
+        margin-bottom: {{ section.settings.bottom_spacing_desktop | append: 'px' }};
+    }
+
+    .announcement_slide {
+        font-size: 14px;
+        font-weight: bold;
+        width: 100%;
+        display: flex;
+        gap: 14px;
+        justify-content: center;
+        align-items: center;
+        padding: 8px 20px;
+    }
+
+    .announcement_swiper img {
+        max-width: 20px;
+        width: 100%;
+    }
+
+    @media only screen and (max-width: 480px) {
+        #shopify-section-{{ section.id }} {
+            margin-top: {{ section.settings.top_spacing_mobile | append: 'px' }};
+            margin-bottom: {{ section.settings.bottom_spacing_mobile | append: 'px' }};
+        }
+        #shopify-section-{{ section.id }} .swiper-button-next:after, #shopify-section-{{ section.id }} .swiper-button-prev:after {
+            font-size: 11px;
+
+        }
+
+        #shopify-section-{{ section.id }} .swiper-button-next, #shopify-section-{{ section.id }} .swiper-button-prev {
+            color: #000;
+        }
+
+        .announcement_slide p, .announcement_slide a {
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .announcement_slide {
+            font-size: 12px;
+            padding: 8px 20px;
+        }
+    }
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<div class="new_announcement_bar_container">
+    <div class="swiper announcement_swiper">
+        <div class="swiper-wrapper">
+            {% for block in section.blocks %}
+                <div class="swiper-slide">
+                    <div class="announcement_slide">
+                    {% if block.settings.slide_link != blank %}
+                        <a href="{{ block.settings.slide_link }}">
+                    {% endif %}
+                        {% if block.settings.image != blank %}
+                            <img src="{{ block.settings.image | img_url: 'master' }}">
+                        {% endif %}
+                        <span>
+                            {{ block.settings.slide_text }}
+                        </span>
+                    {% if block.settings.slide_link != blank %}
+                        </a>>
+                    {% endif %}
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+</div>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Initialize Swiper -->
+<script>
+    var swiper = new Swiper(".announcement_swiper", {
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        autoplay: {
+            delay: 5000,
+        },
+        loop: true,
+        slidesPerView: 1,
+        spaceBetween: 10,
+        // Responsive breakpoints
+        breakpoints: {
+            // when window width is >= 640px
+            640: {
+                slidesPerView: 3,
+                spaceBetween: 40
+            }
+        }
+    });
+</script>
+
+{% schema %}
+{
+    "name": "New Announcement",
+    "settings": [
+        {
+            "type": "color",
+            "id": "background_color",
+            "label": "Background",
+            "default": "#f4f2ec"
+        },
+        {
+            "type": "range",
+            "id": "top_spacing_desktop",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px",
+            "label": "Top spacing desktop",
+            "default": 0
+        },
+        {
+            "type": "range",
+            "id": "bottom_spacing_desktop",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px",
+            "label": "Bottom spacing desktop",
+            "default": 0
+        },
+        {
+            "type": "range",
+            "id": "top_spacing_mobile",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px",
+            "label": "Top spacing mobile",
+            "default": 0
+        },
+        {
+            "type": "range",
+            "id": "bottom_spacing_mobile",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px",
+            "label": "Bottom spacing mobile",
+            "default": 0
+        }
+    ],
+    "blocks": [
+        {
+            "name": "Slide",
+            "type": "slide",
+            "settings": [
+                {
+                    "type": "text",
+                    "id": "slide_text",
+                    "label": "Slide text"
+                },
+                {
+                    "type": "image_picker",
+                    "id": "image",
+                    "label": "Image"
+                },
+                {
+                    "type": "url",
+                    "id": "slide_link",
+                    "label": "Slide link"
+                }
+        ]
+    }
+    ],
+    "presets": [
+        {
+            "name": "New Announcement"
+        }
+    ]
+}
+{% endschema %}

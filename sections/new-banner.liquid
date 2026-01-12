@@ -1,0 +1,319 @@
+<style>
+    #shopify-section-{{ section.id }} {
+        background-color: {{ section.settings.background_color }};
+        margin-top: {{ section.settings.top_spacing_desktop | append: 'px' }};
+        margin-bottom: {{ section.settings.bottom_spacing_desktop | append: 'px' }};
+    }
+
+    .images_banner {
+        display: flex;
+    }
+
+    .images_small_images_container, .images_big_image {
+        width: 50%;
+    }
+
+    .images_big_image img {
+        width: 100%;
+        height: {{ section.settings.height_desktop | append: 'px' }};
+        object-fit: cover;
+    }
+
+    .images_small_image {
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        width: 50%;
+        height: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: end;
+    }
+
+    .images_small_image a {
+        margin-bottom: 50px;
+    }
+
+    .images_small_images_container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .images_big_image {
+        position: relative;
+    }
+
+    .images_big_content {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        padding: 0 64px;
+    }
+
+    .above_heading {
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .above_heading_stars {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2px;
+    }
+
+    .above_heading p {
+        margin-bottom: 0;
+    }
+
+    .above_heading svg {
+        max-width: 20px;
+        max-height: 20px;
+        vertical-align: middle;
+    }
+
+    .above_heading svg  path {
+        fill: #dbad3a;
+    }
+
+    .images_banner p, .images_banner h1 {
+        color: #fff;
+    }
+
+    a.first_button_banner {
+      background: #fff;
+      color: #000;
+      border-color: #fff;
+    }
+
+    a.second_button_banner {
+      color: #fff;
+      background: transparent;
+      border-color: #fff;
+    }
+
+  .buttons_container_banner {
+    display: flex;
+    gap: 20px;
+  }
+
+    @media only screen and (max-width: 480px) {
+        #shopify-section-{{ section.id }} {
+            margin-top: {{ section.settings.top_spacing_mobile | append: 'px' }};
+            margin-bottom: {{ section.settings.bottom_spacing_mobile | append: 'px' }};
+        }
+
+        .images_banner {
+            flex-direction: column;
+        }
+
+        .images_big_image img {
+          height: auto;
+        }
+
+        .images_small_images_container, .images_big_image {
+            width: 100%;
+        }
+
+        .images_small_image {
+            min-height: 160px;
+        }
+
+        .images_small_image a {
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .images_big_content {
+            padding: 20px;
+        }
+
+        .buttons_container_banner {
+            display: flex;
+            gap: 20px;
+            font-size: 14px;
+        }
+    }
+</style>
+
+<div class="images_banner">
+    <div class="images_big_image">
+        <img src="{{ section.settings.image | img_url: 'master' }}">
+        <div class="images_big_content">
+            <div class="above_heading">
+                {% if section.settings.star_svg %}
+                    <div class="above_heading_stars">
+                        {% for i in (1..5) %}
+                            {% render 'star-svg' %}
+                        {% endfor %}
+                    </div>
+                {% endif %}
+                <p>{{ section.settings.above_heading }}</p>
+            </div>
+            <h1>{{ section.settings.heading }}</h1>
+            <div class="text-overlay__block rte enlarge-text">
+                <p>{{ section.settings.subheading }}</p>
+            </div>
+            <div class="buttons_container_banner">
+                <a href="{{ section.settings.button_url_1 }}" class="btn first_button_banner btn--primary">
+                    {{ section.settings.button_text_1 }}
+                </a>
+                <a href="{{ section.settings.button_url_2 }}" class="btn second_button_banner btn--primary">
+                    {{ section.settings.button_text_2 }}
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="images_small_images_container">
+        {% for block in section.blocks %}
+            <div class="images_small_image" style="background-image: url('{{ block.settings.image | img_url: "master" }}')">
+                <a href="{{ block.settings.button_link }}" class="btn btn--primary">
+                    {{ block.settings.button_text }}
+                </a>
+            </div>
+        {% endfor %}
+    </div>
+</div>
+
+{% schema %}
+{
+    "name": "Images banner",
+    "settings": [
+        {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+        },
+        {
+            "type": "text",
+            "id": "above_heading",
+            "label": "Above heading"
+        },
+        {
+            "type": "checkbox",
+            "id": "star_svg",
+            "label": "Show review start svg in subheading",
+            "default": true
+        },
+        {
+            "type": "text",
+            "id": "heading",
+            "label": "Heading"
+        },
+        {
+            "type": "richtext",
+            "id": "subheading",
+            "label": "Subheading"
+        },
+        {
+            "type": "text",
+            "id": "button_text_1",
+            "label": "Button text 1"
+        },
+        {
+            "type": "url",
+            "id": "button_url_1",
+            "label": "Button url 1"
+        },
+        {
+            "type": "text",
+            "id": "button_text_2",
+            "label": "Button text 2"
+        },
+        {
+            "type": "url",
+            "id": "button_url_2",
+            "label": "Button url 2"
+        },
+        {
+            "type": "range",
+            "id": "height_desktop",
+            "min": 300,
+            "max": 1000,
+            "step": 20,
+            "unit": "px",
+            "label": "Height desktop",
+            "default": 500
+        },
+        {
+            "type": "range",
+            "id": "top_spacing_desktop",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px",
+            "label": "Top spacing desktop",
+            "default": 50
+        },
+        {
+            "type": "range",
+            "id": "bottom_spacing_desktop",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px",
+            "label": "Bottom spacing desktop",
+            "default": 50
+        },
+        {
+            "type": "range",
+            "id": "top_spacing_mobile",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px",
+            "label": "Top spacing mobile",
+            "default": 50
+        },
+        {
+            "type": "range",
+            "id": "bottom_spacing_mobile",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "px",
+            "label": "Bottom spacing mobile",
+            "default": 50
+        }
+    ],
+    "blocks": [
+        {
+            "name": "Image",
+            "type": "image",
+            "settings": [
+                {
+                    "type": "image_picker",
+                    "id": "image",
+                    "label": "Image"
+                },
+                {
+                    "type": "text",
+                    "id": "button_text",
+                    "label": "Button text"
+                },
+                {
+                    "type": "url",
+                    "id": "button_link",
+                    "label": "Button link"
+                }
+            ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "Images banner"
+        }
+    ]
+}
+{% endschema %}

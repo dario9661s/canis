@@ -1,0 +1,41 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "settings": {
+        "title": "",
+        "description": "",
+        "text_align": "text-start",
+        "display_type": "selected",
+        "selected_collections": [
+          "turen",
+          "kuchenfarbe",
+          "fliesenlack",
+          "mobel-1",
+          "wande-1",
+          "fassade",
+          "holzpaneele",
+          "mobellack",
+          "fenster",
+          "gartenzaun",
+          "metall-streichen"
+        ],
+        "collections_per_page": 16,
+        "card_size": "small",
+        "use_product_image": false
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

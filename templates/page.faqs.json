@@ -1,0 +1,205 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_page_title": false,
+        "heading_align": "text-center"
+      }
+    },
+    "image-banner": {
+      "type": "image-banner",
+      "blocks": {
+        "banner-heading-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Hilfe und FAQs",
+            "heading_size": "h0",
+            "heading_h1": true
+          }
+        },
+        "banner-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "enlarge_text": true
+          }
+        }
+      },
+      "block_order": [
+        "banner-heading-0",
+        "banner-text-1"
+      ],
+      "settings": {
+        "image_desktop": "shopify://shop_images/250825_HT-FARBEN_WEBSITE_FOTOS_KOSCHIER-11.jpg",
+        "url": "",
+        "height_mode": "fixed",
+        "fixed_height_desktop": 400,
+        "fixed_height_mobile": 320,
+        "overlay_position": "justify-start items-center",
+        "overlay_text_align": "text-start",
+        "mob_center_text": true,
+        "mobile_stacked": false,
+        "color_scheme": "white",
+        "full_width": true,
+        "transparent_content_color": "#ffffff",
+        "tint_color": "#000000",
+        "tint_opacity": 20,
+        "prevent_animation": false
+      }
+    },
+    "faqs": {
+      "type": "faq",
+      "blocks": {
+        "faq-category-1": {
+          "type": "category",
+          "settings": {
+            "text": "Produkte"
+          }
+        },
+        "faq-question-1": {
+          "type": "question",
+          "settings": {
+            "icon": "question_mark",
+            "heading": "Welches Produkt ist das richtige für mein Projekt?",
+            "text": "<p>Das hängt vom Untergrund und der gewünschten Belastbarkeit ab. In unserem Shop finden Sie viele Infos zu jedem Produkt – und wenn Sie unsicher sind, helfen wir Ihnen gerne persönlich weiter.<br/><br/>Unser Sortiment ist übrigens deutlich größer, als wir aktuell online zeigen können, da wir unsere Listings noch ausbauen. Bei speziellen Wünschen oder Anfragen kommen Sie daher am besten direkt auf uns zu – wir finden gemeinsam die passende Lösung aus dem Hagentaler Sortiment.<br/><br/></p>"
+          }
+        },
+        "faq-question-2": {
+          "type": "question",
+          "settings": {
+            "icon": "chat_bubble",
+            "heading": "Kann ich bei Hagentaler auch individuelle Farbtöne mischen lassen?",
+            "text": "<p>Ja, wir fertigen gerne Spezialfarbtöne nach deinen Wünschen (z. B. RAL, NCS oder anhand eines Musters). Bitte habe Verständnis, dass individuelle Mischungen von der Rückgabe ausgeschlossen sind und aufgrund technischer Grenzen nicht immer zu 100 % exakt, aber sehr nahe am gewünschten Farbton liegen.<br/>Zudem kann es bei Sondertönungen erforderlich sein, größere Gebindegrößen zu wählen, um die Farbdosierung präzise umsetzen zu können.<br/><br/>Für eine persönliche Beratung und ein Angebot kontaktiere uns einfach per E-Mail unter shop@ht-farbenlacke.com<br/><br/><br/></p>"
+          }
+        },
+        "faq-category-2": {
+          "type": "category",
+          "settings": {
+            "text": "Versand"
+          }
+        },
+        "question_qmMJtK": {
+          "type": "question",
+          "settings": {
+            "icon": "price_tag",
+            "heading": "Was kostet der Versand?",
+            "text": "<p>Wir liefern nach Österreich und Deutschland. Die Versandkosten betragen pauschal <strong>€ 4,90 pro Bestellung</strong>.<br/><br/>Ab einem Bestellwert von <strong>€ 69,-</strong> ist der Versand kostenlos.</p>"
+          }
+        },
+        "faq-question-3": {
+          "type": "question",
+          "settings": {
+            "icon": "map_pin",
+            "heading": "Wie lange dauert der Versand?",
+            "text": "<p>Wir bemühen uns, deine Bestellung so schnell wie möglich zu bearbeiten und zu versenden. Die genauen Lieferzeiten und Versandkosten können je nach Bestellumfang und Lieferadresse variieren. <br/><br/>Grundsätzlich gilt aber folgendes:</p><ul><li>Österreich: 2–3 Werktage</li><li>Deutschland: 2–3 Werktage</li></ul><p>Damit der Tag der Bestellung bereits mitzählt, muss die Bestellung <strong>vor 14:00 Uhr</strong> bei uns eingehen.</p>"
+          }
+        },
+        "faq-question-6": {
+          "type": "question",
+          "settings": {
+            "icon": "clock",
+            "heading": "Was mache ich, wenn meine Bestellung beschädigt oder falsch ausgeliefert wurde?",
+            "text": "<p>Sollte die Ware beschädigt angekommen sein oder Sie den falschen Artikel erhalten haben, kontaktieren Sie uns bitte per Mail an <a><strong>shop@ht-farbenlacke.com</strong></a><br/><br/>Wir sorgen selbstverständlich dafür, dass Sie den richtigen Artikel schnellstmöglich erhalten. In diesem Fall stellen wir Ihnen ein Rücksendeetikett zur Verfügung – für Sie entstehen keine Mehrkosten.</p><p>👉 Damit wir Ihr Anliegen zügig bearbeiten können, senden Sie bitte <strong>keine weiteren Nachrichten nach Eröffnung Ihres Tickets</strong>. Jede zusätzliche Nachricht reiht Ihr Ticket neu ein und verzögert die Bearbeitung. Wir melden uns umgehend, sobald es Neuigkeiten gibt. Vielen Dank für Ihr Verständnis!</p>"
+          }
+        },
+        "faq-question-5": {
+          "type": "question",
+          "settings": {
+            "icon": "return",
+            "heading": "Wie schicke ich ein Produkt zurück?",
+            "text": "<p>Sie können Ihre Bestellung innerhalb von <strong>14 Tagen ohne Angabe von Gründen</strong> zurückschicken (Widerrufsrecht beachten).<br/><br/>Bitte kontaktieren Sie uns per Mail an shop@hagentaler.de oder senden Sie die Ware direkt an folgende Adresse:<br/><strong><br/>HT Farben & Lacke GmbH</strong><br/><strong>Hirschäckergasse 4<br/>2514 Traiskirchen<br/>Österreich<br/><br/></strong>Nach Eingang und Prüfung Ihrer Rücksendung erhalten Sie innerhalb weniger Tage eine entsprechende Gutschrift.</p><p>⚠️ <strong>Wichtiger Hinweis:</strong> Spezialfarbtöne, die nicht in unserem Onlineshop gelistet sind und individuell auf Auftrag gemischt wurden, sind vom Rückgaberecht ausgeschlossen.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq-category-1",
+        "faq-question-1",
+        "faq-question-2",
+        "faq-category-2",
+        "question_qmMJtK",
+        "faq-question-3",
+        "faq-question-6",
+        "faq-question-5"
+      ],
+      "settings": {
+        "heading": "FAQs",
+        "heading_align": "text-center",
+        "color_scheme": "none",
+        "full_width": true
+      }
+    },
+    "contact-form": {
+      "type": "contact-form",
+      "blocks": {
+        "contact-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Wenn du die gesuchten Antworten nicht in unseren FAQ finden konntest, sende uns bitte eine E-Mail mit dem untenstehenden Kontaktformular.</p>",
+            "half_width": false
+          }
+        },
+        "contact-name-2": {
+          "type": "name",
+          "settings": {
+            "required": true,
+            "half_width": true
+          }
+        },
+        "contact-email-3": {
+          "type": "email",
+          "settings": {
+            "required": true,
+            "half_width": true
+          }
+        },
+        "contact-dropdown-4": {
+          "type": "dropdown",
+          "settings": {
+            "title": "Wie können wir helfen?",
+            "options": "Bestellung & Lieferung\nBeratung & Technik\nRetoure & Reklamation\nProjektanfrage & B2B\nRechnung & Zahlung\nSonstiges",
+            "half_width": false
+          }
+        },
+        "contact-body-5": {
+          "type": "body",
+          "settings": {
+            "required": true,
+            "half_width": false
+          }
+        }
+      },
+      "block_order": [
+        "contact-text-1",
+        "contact-name-2",
+        "contact-email-3",
+        "contact-dropdown-4",
+        "contact-body-5"
+      ],
+      "settings": {
+        "heading": "Keine Antwort auf dein Problem gefunden?",
+        "heading_align": "text-center",
+        "image_position": "top",
+        "color_scheme": "3",
+        "full_width": false,
+        "button_style": "btn btn--primary"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image-banner",
+    "faqs",
+    "contact-form"
+  ]
+}
